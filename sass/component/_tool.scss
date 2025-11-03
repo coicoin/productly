@@ -1,0 +1,46 @@
+.tools__title {
+    @include font($size: 3.4rem, $height: 4.6rem);
+    padding: 70px 30%;
+    margin: 0;
+    text-align: center;
+    color: $color-heading;
+}
+
+.loyout-4-column {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.loyout-4-column > .tool {
+  width: 25%;
+  flex-wrap: wrap;
+}
+
+.tool__heading {
+    padding: 30px 0 16px;
+    margin: 0;
+    color: $color-heading;
+}
+
+.tool__description {
+    margin: 0;
+    color: $color-text;
+}
+
+.tools-button {
+    padding-top: 60px;
+    text-align: center;
+}
+
+.tools__wrapper > .tool-background-wrapper {
+    fill: linear-gradient(180deg, rgba(255, 229, 210, 0.63) 0%, rgba(255, 244, 229, 0) 100%);
+    position: relative;
+    bottom: 170px;
+    z-index: -1;
+}
+
+.tools__wrapper {
+    margin-bottom: -170px;
+}

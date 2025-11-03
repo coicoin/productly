@@ -1,0 +1,55 @@
+.about-us__wrapper {
+    margin-top: 96px;
+}
+
+.about-us__title {
+    margin-bottom: 14px;
+    color: $color-heading;
+}
+
+.about-us__text {
+    margin-top: 14px;
+    margin-bottom: 45px;
+    color: $color-text;
+}
+
+.about-us .loyout-3-column {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.loyout-3-column > .employee.block_shadowed {
+    flex: 0 0 30%; /* Каждый элемент занимает ~30% ширины, может сжиматься/расти */
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 25px;
+}
+
+.employee__name {
+    @include font($size: 1.6rem, $height: 2.6rem, $weight: 700);
+    margin: 0;
+    color: $color-text;
+}
+
+.employee__title {
+    @include font($size: 1.4rem, $height: 2.6rem, $weight: 400);
+    margin: 0;
+    color: $color-text;
+}
+
+.employee__email {
+    @include font($size: 1.4rem, $height: 2.6rem, $weight: 400);
+    color: $color-link;
+    text-decoration: none;
+}
+
+.employee__photo {
+    width: 158px;
+    position: relative;
+    top: 10px;
+}

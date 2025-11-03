@@ -1,0 +1,60 @@
+.loyout-3-column {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px 33px;
+}
+
+.strategy:hover {
+    cursor: pointer;
+    color: $color-colored-button;
+    transition: all .3s;
+}
+
+.loyout-3-column > .strategy.block_shadowed {
+  flex: 0 0 31%;
+  flex-wrap: wrap;
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+}
+
+.strategies__title {
+    margin-bottom: 14px;
+}
+
+.strategies__text {
+    margin: 0;
+}
+
+.strategies__tags {
+    height: 28px;
+    padding: 24px 0 31px 0;
+}
+
+.strategies .tag {
+    border-radius: 90px;
+    padding: 7px 14px;
+    margin-right: 7px;
+    color: $color-text;
+}
+
+.strategies .tag:last-child {
+    margin-right: 0;
+}
+
+.strategies__tags > .tag_bordered {
+    border: 1px solid $color-border;
+}
+
+.strategies__tags > .tag_selected {
+    background: $color-colored-button;
+    color: $color-light;
+}
+
+.strategy__tags > .tag_colored {
+    @include font($size: 1.3rem, $height: 2.8rem, $weight: 400);
+    background: $color-tag;
+}
+
+.strategy__heading, .strategy__tags {
+    margin: 24px 33px;
+}

@@ -1,0 +1,24 @@
+{
+  "name": "productly",
+  "version": "1.0.0",
+  "description": "1. https://www.figma.com/design/Z7b86A3OdV6kAgoeZBPOZ7/Template-1",
+  "homepage": "https://gitlab.com/frontend4524040/productly#readme",
+  "bugs": {
+    "url": "https://gitlab.com/frontend4524040/productly/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/frontend4524040/productly.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "style": "sass --watch sass/style.scss sass/style.css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

@@ -1,0 +1,100 @@
+.contact-us {
+    background: $color-background
+}
+
+.contact-us__wrapper {
+    margin-top: 100px;
+    padding-top: 62px;
+    padding-bottom: 90px;
+}
+
+.contact-us__title {
+    margin: 0;
+    color: $color-heading;
+}
+
+.contact-us__text {
+    margin: 0;
+    padding: 17px 91px 33px 0;
+    color: $color-text;
+}
+
+.loyout-2-column {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.loyout-2-column > * {
+    flex: 0 0 48%;
+}
+
+.phone-object {
+    margin-right: 3px;
+}
+
+.email-object {
+    margin-right: 3px;
+}
+
+.contact-us__form {
+    width: 100%;
+}
+
+.contact-us__phone {
+    @include font($size: 2.5rem, $height: 2.6rem, $weight: 400);
+    color: $color-text;
+    text-decoration: none;
+}
+
+.contact-us__email {
+    @include font($size: 2.5rem, $height: 2.6rem, $weight: 400);
+    color: $color-text;
+    text-decoration: none;
+}
+
+.contact-us__input-name, .contact-us__input-email {
+    @include font($size: 1.6rem, $height: 2.6rem, $weight: 400);
+    color: $color-heading;
+    border: 1px solid #f90;
+    border-radius: 5px;
+    width: 280px;
+    height: 45px;
+    box-sizing: border-box;
+    padding-left: 21px;
+}
+
+.contact-us__input-question {
+    @include font($size: 1.6rem, $height: 2.6rem, $weight: 400);
+    border: none;
+    color: $color-heading;
+    margin-top: 18px;
+    width: 100%;
+    height: 159px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    resize  : none;
+    padding-left: 21px;
+}
+
+.contact-us__input-name:focus,
+.contact-us__input-email:focus,
+.contact-us__input-question:focus {
+    outline: 1px solid #f03e3d;
+    border: #f03e3d;
+    background: #fff0f0;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.contact-us__input-name:focus::placeholder,
+.contact-us__input-email:focus::placeholder,
+.contact-us__input-question:focus::placeholder {
+  color: #f03e3d;
+  transition: color 0.3s;
+  opacity: 1;
+}
+
+.contact-us__button .button_colored {
+    margin-top: 20px;
+    width: 117px;
+}
