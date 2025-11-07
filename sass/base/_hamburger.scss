@@ -1,0 +1,38 @@
+$hamburger-line-height: 3px;
+
+%hamburger__line {
+    content: "";
+    display: inline-block;
+    position: absolute;
+    background: $color-hamburger;
+    border-radius: 5px;
+    height: $hamburger-line-height;
+    width: 100%;
+}
+
+.hamburger {
+    display: none;
+    position: relative;
+    width: 31px;
+    height: 25px;
+    margin-right: 30px;
+    @include media-tablet {
+        display: inline-block;
+    }
+    &::before {
+        @extend %hamburger__line;
+        top: 0;
+        left: 0;
+    }
+    &::after {
+        @extend %hamburger__line;
+        bottom: 0;
+        left: 0;
+    }
+}
+
+.hamburger__line {
+    @extend %hamburger__line;
+    top: calc(50% - $hamburger-line-height / 2); //-1.5px is a half height of line to display hamburger evenly
+    left: 0;
+}

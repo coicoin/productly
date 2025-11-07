@@ -14,3 +14,9 @@
         color: $color-colored-button-hover;
     }
 }
+
+.header__navigation {
+    @include media-tablet {
+        display: none;
+    }
+}

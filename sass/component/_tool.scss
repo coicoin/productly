@@ -3,7 +3,24 @@
     background-image: url("../img/backgrounds/tools-bg.svg");
     background-position: center bottom;
     background-size: 100%;
-    background-repeat: none;
+    background-repeat: no-repeat;
+}
+
+.tool-container {
+    @include media-tablet {
+        flex-wrap: wrap;
+        >.tool {
+            flex-basis: 43%;
+            text-align: center;
+        }
+    }
+    @include media-mobile {
+        flex-wrap: wrap;
+        >.tool {
+            flex-basis: 100%;
+            margin-bottom: 47px;
+        }
+    }
 }
 
 .tools__title {
@@ -31,4 +48,7 @@
 .tools__button {
     margin-top: 60px;
     text-align: center;
+    @include media-mobile {
+        margin-top: 0;
+    }
 }

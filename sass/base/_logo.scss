@@ -1,10 +1,21 @@
+.logo {
+    display: flex;
+}
+
+.logo-object {
+    width: 160px;
+    height: 30px;
+}
+
 .logo-path {
     @extend %transition;
 }
 
-.logo-svg:hover {
+.logo-svg {
     cursor: pointer;
-    .logo-path {
-        fill: $color-colored-button;
+    &:hover {
+        .logo-path {
+            fill: $color-colored-button;
+        }
     }
 }
