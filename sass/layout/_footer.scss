@@ -1,30 +1,33 @@
 .footer {
-    padding: 58px 0 72px 0;
+    padding: 60px 0 70px;
 }
 
-.footer .loyout-4-column {
-    justify-content: space-between;
-    align-items: flex-start;
+.footer__wrapper {
+    display: flex;
 }
 
-.footer-navigation_links {
-    @include font($size: 1.6rem, $height: 3.5rem, $weight: 400px);
+.footer-navigation {
+    flex-grow: 1;
+    padding-left: 152px;
+}
+
+.footer-navigation__title {
+    @include font($size: 2rem, $height: 3rem, $weight: 400px);
+    color: $color-heading;
+    margin: 0 0 15px;
+}
+
+.footer-navigation__links {
+    @extend %font-additional;
+    a {
+        color: $color-text;
+        @extend %transition;
+        @include font($size: 1.6rem, $height: 3.5rem, $weight: 400px);
+        text-decoration: none;
+        &:hover {
+            color: $color-colored-button;
+        }
+    }
     list-style-type: none;
     padding-left: 0;
-}
-
-.footer-navigation_links .footer-navigation_link {
-    text-decoration: none;
-    color: $color-text;
-}
-
-.footer-navigation_links .footer-navigation_link:hover {
-    color: $color-colored-button;
-}
-
-.footer__heading {
-    @include font($size: 2rem, $height: 3rem, $weight: 400px);
-    margin-top: 0;
-    margin-bottom: 15px;
-    color: $color-heading;
 }

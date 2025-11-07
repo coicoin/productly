@@ -1,55 +1,57 @@
-.about-us__wrapper {
-    margin-top: 96px;
+$image-gap: 32px;
+
+.about-us {
+    padding: 30px 0 100px 0;
 }
 
 .about-us__title {
-    margin-bottom: 14px;
+    margin: 0 0 14px;
     color: $color-heading;
 }
 
 .about-us__text {
-    margin-top: 14px;
-    margin-bottom: 45px;
+    margin: 0 0 45px;
     color: $color-text;
 }
 
-.about-us .loyout-3-column {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 22px;
+.employee-container {
+    padding-right: $image-gap;
 }
 
-.loyout-3-column > .employee.block_shadowed {
-    flex: 0 0 30%; /* Каждый элемент занимает ~30% ширины, может сжиматься/расти */
-    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.05);
-    border-radius: 10px;
+.employee {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding-left: 25px;
+    padding: 35px;
+    position: relative;
+    width: calc(30% - $image-gap);
 }
 
 .employee__name {
     @include font($size: 1.6rem, $height: 2.6rem, $weight: 700);
-    margin: 0;
     color: $color-text;
+    margin: 0;
 }
 
 .employee__title {
     @include font($size: 1.4rem, $height: 2.6rem, $weight: 400);
-    margin: 0;
     color: $color-text;
+    margin: 0;
 }
 
 .employee__email {
     @include font($size: 1.4rem, $height: 2.6rem, $weight: 400);
     color: $color-link;
     text-decoration: none;
+    &:hover {
+        text-decoration: underline;
+    }
 }
 
 .employee__photo {
-    width: 158px;
-    position: relative;
-    top: 10px;
+    width: 98px;
+    height: 98px;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    right: -$image-gap;
+    box-shadow: 0 15px 30px 0 rgba(0, 0, 0, 0.15);
 }

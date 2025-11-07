@@ -1,9 +1,12 @@
-@charset "UTF-8";
-.logo-path {
+.strategy:hover, .footer-navigation__links a, .navigation__link:hover, .logo-path, .link-button:hover, .button {
   transition: all 0.3s ease-out;
 }
 
-.promo__buttons > .link-button, h1 {
+.button, body {
+  font-family: "Open Sans", Verdana, sans-serif;
+}
+
+.promo__text, .footer-navigation__links, .link-button, h1 {
   font-family: "Poppins", Verdana, sans-serif;
 }
 
@@ -12,8 +15,10 @@ html {
 }
 
 body {
+  font-style: normal;
+  font-weight: normal;
   font-size: 1.6rem;
-  font-family: "Open Sans", Verdana, sans-serif;
+  line-height: 2.6rem;
 }
 
 h1 {
@@ -51,43 +56,56 @@ h5 {
   line-height: 2.6rem;
 }
 
+.block_shadowed {
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}
+
 .button {
-  font-family: "Open Sans", Verdana, sans-serif;
-  padding: 11px 25px 13px;
   font-style: normal;
   font-weight: 600;
   font-size: 1.6rem;
   line-height: 2.2rem;
+  padding: 11px 25px 13px;
   border-radius: 4px;
   cursor: pointer;
-  transition: all 0.3s;
 }
-.button_bordered {
-  background: #ffffff;
-  border: 1px solid #D7D7D7;
-  color: #544837;
-}
-
 .button_bordered {
   background: #ffffff;
   border: 1px solid #D7D7D7;
   color: #173a56;
 }
-
+.button_bordered:hover {
+  background: #bcd0e5;
+  border-color: #bcd0e5;
+}
 .button_colored {
   background: #f90;
   color: #ffffff;
   border: 1px solid #f90;
 }
-
-.button_bordered:hover {
-  background: #bcd0e5;
-  border: 1px solid #bcd0e5;
-}
-
 .button_colored:hover {
   background: #ff7549;
-  border: 1px solid #ff7549;
+  border-color: #ff7549;
+}
+
+.link-button {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  color: #f90;
+  display: inline-flex;
+  align-items: center;
+}
+
+.link-button__text {
+  margin-left: 9px;
+}
+
+.link-button:hover {
+  color: #ff7549;
+  cursor: pointer;
 }
 
 .logo-svg:hover {
@@ -95,6 +113,121 @@ h5 {
 }
 .logo-svg:hover .logo-path {
   fill: #f90;
+}
+
+.navigation {
+  display: flex;
+  font-size: 1.5rem;
+  line-height: 2.8rem;
+}
+
+.navigation__link {
+  list-style: none;
+  padding: 0 10px;
+  cursor: pointer;
+  color: #2f281e;
+}
+.navigation__link:hover {
+  color: #ff7549;
+}
+
+.ico {
+  cursor: pointer;
+  display: inline-block;
+}
+
+.icon-square {
+  width: 50px;
+  height: 50px;
+  border-radius: 19px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-square_violet {
+  background-color: #7752be;
+}
+.icon-square_yellow {
+  background-color: #fab005;
+}
+.icon-square_red {
+  background-color: #f03e3d;
+}
+.icon-square_blue {
+  background-color: #4dadf7;
+}
+
+.ico_play {
+  background-image: url("../img/icons/play.svg");
+  width: 18px;
+  height: 19px;
+}
+
+.ico_arrow {
+  background-image: url("../img/icons/arrow.svg");
+  width: 11px;
+  height: 17px;
+}
+
+.ico_snake {
+  background-image: url("../img/icons/snake.svg");
+  width: 18px;
+  height: 14px;
+}
+
+.ico_heart {
+  background-image: url("../img/icons/heart.svg");
+  width: 16px;
+  height: 14px;
+}
+
+.ico_sand-watch {
+  background-image: url("../img/icons/sand-watch.svg");
+  width: 14px;
+  height: 16px;
+}
+
+.ico_phone {
+  background-image: url("../img/icons/phone.svg");
+  width: 25px;
+  height: 25px;
+}
+
+.ico_letter {
+  background-image: url("../img/icons/letter.svg");
+  width: 25px;
+  height: 25px;
+}
+
+.tags {
+  display: flex;
+}
+.tags > * {
+  margin-right: 7px;
+}
+
+.tag {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.3rem;
+  line-height: 2.8rem;
+  color: #544837;
+  border-radius: 90px;
+  padding: 0 14px;
+}
+.tag_selected {
+  background: #f90;
+  color: #ffffff;
+}
+.tag_bordered {
+  border: 1px solid #D7D7D7;
+}
+.tag_colored {
+  background: #f5f5f5;
+}
+
+.tag:last-child {
+  margin-right: 0;
 }
 
 .wrapper {
@@ -122,172 +255,140 @@ header {
   margin-left: 0;
 }
 
-.navigation {
-  display: flex;
-  font-size: 1.5rem;
-  line-height: 2.8rem;
-}
-
-.navigation__link {
-  list-style: none;
-  padding: 0 10px;
-  cursor: pointer;
-  color: #2f281e;
-}
-
-.navigation__link:hover {
-  color: #ff7549;
-  transition: all 0.3s;
-}
-
 .footer {
-  padding: 58px 0 72px 0;
+  padding: 60px 0 70px;
 }
 
-.footer .loyout-4-column {
-  justify-content: space-between;
-  align-items: flex-start;
+.footer__wrapper {
+  display: flex;
 }
 
-.footer-navigation_links {
-  font-style: normal;
-  font-weight: 400px;
-  font-size: 1.6rem;
-  line-height: 3.5rem;
-  list-style-type: none;
-  padding-left: 0;
+.footer-navigation {
+  flex-grow: 1;
+  padding-left: 152px;
 }
 
-.footer-navigation_links .footer-navigation_link {
-  text-decoration: none;
-  color: #544837;
-}
-
-.footer-navigation_links .footer-navigation_link:hover {
-  color: #f90;
-}
-
-.footer__heading {
+.footer-navigation__title {
   font-style: normal;
   font-weight: 400px;
   font-size: 2rem;
   line-height: 3rem;
-  margin-top: 0;
-  margin-bottom: 15px;
   color: #2f281e;
+  margin: 0 0 15px;
+}
+
+.footer-navigation__links a {
+  color: #544837;
+  font-style: normal;
+  font-weight: 400px;
+  font-size: 1.6rem;
+  line-height: 3.5rem;
+  text-decoration: none;
+}
+.footer-navigation__links a:hover {
+  color: #f90;
+}
+.footer-navigation__links {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.layout-4-column {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.layout-4-column > * {
+  flex-basis: 21%;
+}
+
+.layout-3-column {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.layout-3-column > * {
+  flex-basis: 30%;
+}
+
+.layout-2-column {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.layout-2-column > * {
+  flex-basis: 48%;
 }
 
 .contact-us {
   background: #ffeee1;
-}
-
-.contact-us__wrapper {
-  margin-top: 100px;
-  padding-top: 62px;
-  padding-bottom: 90px;
+  padding: 62px 82px;
 }
 
 .contact-us__title {
-  margin: 0;
+  margin: 0 0 17px;
   color: #2f281e;
+}
+
+.contact-us__content {
+  max-width: 520px;
 }
 
 .contact-us__text {
-  margin: 0;
-  padding: 17px 91px 33px 0;
+  margin: 0 0 34px;
   color: #544837;
 }
 
-.loyout-2-column {
+.contact-us__link {
+  margin: 0 0 19px;
   display: flex;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.loyout-2-column > * {
-  flex: 0 0 48%;
-}
-
-.phone-object {
-  margin-right: 3px;
-}
-
-.email-object {
-  margin-right: 3px;
-}
-
-.contact-us__form {
-  width: 100%;
-}
-
-.contact-us__phone {
+  align-items: center;
   font-style: normal;
-  font-weight: 400;
+  font-weight: normal;
   font-size: 2.5rem;
   line-height: 2.6rem;
+}
+.contact-us__link a {
+  margin-left: 11px;
   color: #544837;
   text-decoration: none;
 }
-
-.contact-us__email {
-  font-style: normal;
-  font-weight: 400;
-  font-size: 2.5rem;
-  line-height: 2.6rem;
-  color: #544837;
-  text-decoration: none;
+.contact-us__link:hover a {
+  text-decoration: underline;
 }
 
-.contact-us__input-name, .contact-us__input-email {
+.contact-us__form input, .contact-us__form textarea {
   font-style: normal;
   font-weight: 400;
   font-size: 1.6rem;
   line-height: 2.6rem;
   color: #2f281e;
-  border: 1px solid #f90;
+  border: 1px solid #ffffff;
+  background-color: #ffffff;
+  padding: 10px 21px;
   border-radius: 5px;
-  width: 280px;
-  height: 45px;
-  box-sizing: border-box;
-  padding-left: 21px;
 }
-
-.contact-us__input-question {
-  font-style: normal;
-  font-weight: 400;
-  font-size: 1.6rem;
-  line-height: 2.6rem;
-  border: none;
-  color: #2f281e;
-  margin-top: 18px;
-  width: 100%;
-  height: 159px;
-  border-radius: 5px;
-  box-sizing: border-box;
-  resize: none;
-  padding-left: 21px;
+.contact-us__form input:focus, .contact-us__form textarea:focus {
+  border-color: #f90;
+  outline: none;
 }
-
-.contact-us__input-name:focus,
-.contact-us__input-email:focus,
-.contact-us__input-question:focus {
-  outline: 1px solid #f03e3d;
-  border: #f03e3d;
-  background: #fff0f0;
-  transition: border-color 0.3s, background-color 0.3s;
-}
-
-.contact-us__input-name:focus::placeholder,
-.contact-us__input-email:focus::placeholder,
-.contact-us__input-question:focus::placeholder {
+.contact-us__form input:invalid, .contact-us__form textarea:invalid {
+  border-color: #f03e3d;
   color: #f03e3d;
-  transition: color 0.3s;
-  opacity: 1;
+  background: #fff0f0;
+}
+.contact-us__form textarea {
+  resize: none;
+  width: 100%;
+  height: 160px;
+}
+
+.contact-us__line {
+  margin-bottom: 19px;
 }
 
 .contact-us__button .button_colored {
-  margin-top: 20px;
-  width: 117px;
+  min-width: 117px;
 }
 
 .promo {
@@ -309,32 +410,26 @@ header {
   color: #2f281e;
 }
 
-.promo__text {
-  color: #544837;
-}
-
-.promo__buttons {
-  margin-top: 45px;
-}
-
-.promo__buttons > .button {
+.promo__buttons > * {
   margin-right: 44px;
 }
 
-.promo__buttons > .link-button {
+.promo__text {
+  max-width: 487px;
+  color: #544837;
   font-style: normal;
-  font-weight: 600;
-  font-size: 1.6rem;
-  line-height: 2.4rem;
-  text-decoration: underline;
-  text-decoration-skip-ink: none;
-  color: #f90;
+  font-weight: 400;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  margin-bottom: 45px;
 }
 
-.promo__buttons > .link-button:hover {
-  color: #ff7549;
-  cursor: pointer;
-  transition: all 0.3s;
+.tools {
+  padding-bottom: 90px;
+  background-image: url("../img/backgrounds/tools-bg.svg");
+  background-position: center bottom;
+  background-size: 100%;
+  background-repeat: none;
 }
 
 .tools__title {
@@ -342,145 +437,87 @@ header {
   font-weight: bold;
   font-size: 3.4rem;
   line-height: 4.6rem;
-  padding: 70px 30%;
-  margin: 0;
+  color: #2f281e;
+  max-width: 462px;
+  margin: auto;
+  margin-bottom: 70px;
   text-align: center;
+}
+
+.tool__icon {
+  margin-bottom: 30px;
+}
+
+.tool__title {
+  margin: 0 0 16px;
   color: #2f281e;
 }
 
-.loyout-4-column {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 50px;
-}
-
-.loyout-4-column > .tool {
-  width: 25%;
-  flex-wrap: wrap;
-}
-
-.tool__heading {
-  padding: 30px 0 16px;
-  margin: 0;
-  color: #2f281e;
-}
-
-.tool__description {
-  margin: 0;
+.tool__text {
   color: #544837;
 }
 
-.tools-button {
-  padding-top: 60px;
+.tools__button {
+  margin-top: 60px;
   text-align: center;
 }
 
-.tools__wrapper > .tool-background-wrapper {
-  fill: linear-gradient(180deg, rgba(255, 229, 210, 0.63) 0%, rgba(255, 244, 229, 0) 100%);
-  position: relative;
-  bottom: 170px;
-  z-index: -1;
+.strategies {
+  padding: 30px 0;
 }
 
-.tools__wrapper {
-  margin-bottom: -170px;
+.strategies__title {
+  margin: 0 0 14px;
 }
 
-.loyout-3-column {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 30px 33px;
+.strategies__text {
+  margin: 0 0 24px;
+}
+
+.strategies__tags {
+  margin-bottom: 31px;
 }
 
 .strategy:hover {
   cursor: pointer;
   color: #f90;
-  transition: all 0.3s;
 }
 
-.loyout-3-column > .strategy.block_shadowed {
-  flex: 0 0 31%;
-  flex-wrap: wrap;
-  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.05);
-  border-radius: 8px;
+.strategy__content {
+  padding: 24px 33px 26px;
 }
 
-.strategies__title {
-  margin-bottom: 14px;
+.strategy__heading {
+  margin: 0 0 29px;
 }
 
-.strategies__text {
-  margin: 0;
+.strategy__wrapper > * {
+  margin-bottom: 30px;
 }
 
-.strategies__tags {
-  height: 28px;
-  padding: 24px 0 31px 0;
-}
-
-.strategies .tag {
-  border-radius: 90px;
-  padding: 7px 14px;
-  margin-right: 7px;
-  color: #544837;
-}
-
-.strategies .tag:last-child {
-  margin-right: 0;
-}
-
-.strategies__tags > .tag_bordered {
-  border: 1px solid #D7D7D7;
-}
-
-.strategies__tags > .tag_selected {
-  background: #f90;
-  color: #ffffff;
-}
-
-.strategy__tags > .tag_colored {
-  font-style: normal;
-  font-weight: 400;
-  font-size: 1.3rem;
-  line-height: 2.8rem;
-  background: #f5f5f5;
-}
-
-.strategy__heading, .strategy__tags {
-  margin: 24px 33px;
-}
-
-.about-us__wrapper {
-  margin-top: 96px;
+.about-us {
+  padding: 30px 0 100px 0;
 }
 
 .about-us__title {
-  margin-bottom: 14px;
+  margin: 0 0 14px;
   color: #2f281e;
 }
 
 .about-us__text {
-  margin-top: 14px;
-  margin-bottom: 45px;
+  margin: 0 0 45px;
   color: #544837;
 }
 
-.about-us .loyout-3-column {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 22px;
+.employee-container {
+  padding-right: 32px;
 }
 
-.loyout-3-column > .employee.block_shadowed {
-  flex: 0 0 30%; /* Каждый элемент занимает ~30% ширины, может сжиматься/расти */
-  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.05);
-  border-radius: 10px;
+.employee {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-left: 25px;
+  padding: 35px;
+  position: relative;
+  width: calc(30% - 32px);
 }
 
 .employee__name {
@@ -488,8 +525,8 @@ header {
   font-weight: 700;
   font-size: 1.6rem;
   line-height: 2.6rem;
-  margin: 0;
   color: #544837;
+  margin: 0;
 }
 
 .employee__title {
@@ -497,8 +534,8 @@ header {
   font-weight: 400;
   font-size: 1.4rem;
   line-height: 2.6rem;
-  margin: 0;
   color: #544837;
+  margin: 0;
 }
 
 .employee__email {
@@ -509,18 +546,36 @@ header {
   color: #1943ef;
   text-decoration: none;
 }
-
-.employee__photo {
-  width: 158px;
-  position: relative;
-  top: 10px;
+.employee__email:hover {
+  text-decoration: underline;
 }
 
-/*! normalize.scss v0.1.0 | MIT License | based on git.io/normalize */
+.employee__photo {
+  width: 98px;
+  height: 98px;
+  border-radius: 50%;
+  position: absolute;
+  top: 20px;
+  right: -32px;
+  box-shadow: 0 15px 30px 0 rgba(0, 0, 0, 0.15);
+}
+
+/* ==========================================================================
+   Normalize.scss settings
+   ========================================================================== */
+/**
+ * Includes legacy browser support IE6/7
+ *
+ * Set to false if you want to drop support for IE6 and IE7
+ */
+/* Base
+   ========================================================================== */
 /**
  * 1. Set default font family to sans-serif.
- * 2. Prevent iOS text size adjust after orientation change, without disabling
- *    user zoom.
+ * 2. Prevent iOS and IE text size adjust after device orientation change,
+ *    without disabling user zoom.
+ * 3. Corrects text resizing oddly in IE 6/7 when body `font-size` is set using
+ *  `em` units.
  */
 html {
   font-family: sans-serif; /* 1 */
@@ -560,7 +615,7 @@ summary {
 }
 
 /**
- * 1. Correct `inline-block` display not defined in IE 8/9.
+ * 1. Correct `inline-block` display not defined in IE 6/7/8/9 and Firefox 3.
  * 2. Normalize vertical alignment of `progress` in Chrome, Firefox, and Opera.
  */
 audio,
@@ -572,7 +627,7 @@ video {
 }
 
 /**
- * Prevent modern browsers from displaying `audio` without controls.
+ * Prevents modern browsers from displaying `audio` without controls.
  * Remove excess height in iOS 5 devices.
  */
 audio:not([controls]) {
@@ -582,7 +637,7 @@ audio:not([controls]) {
 
 /**
  * Address `[hidden]` styling not present in IE 8/9/10.
- * Hide the `template` element in IE 8/9/11, Safari, and Firefox < 22.
+ * Hide the `template` element in IE 8/9/10/11, Safari, and Firefox < 22.
  */
 [hidden],
 template {
@@ -599,10 +654,10 @@ a {
 }
 
 /**
- * Improve readability when focused and also mouse hovered in all browsers.
+ * Improve readability of focused elements when they are also in an
+ * active/hover state.
  */
-a:active,
-a:hover {
+a:active, a:hover {
   outline: 0;
 }
 
@@ -631,7 +686,16 @@ dfn {
 }
 
 /**
- * Address styling not present in IE 8/9.
+ * Address variable `h1` font-size and margin within `section` and `article`
+ * contexts in Firefox 4+, Safari, and Chrome.
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/**
+ * Addresses styling not present in IE 8/9.
  */
 mark {
   background: #ff0;
@@ -667,7 +731,8 @@ sub {
 /* Embedded content
    ========================================================================== */
 /**
- * Remove border when inside `a` element in IE 8/9/10.
+ * 1. Remove border when inside `a` element in IE 8/9/10.
+ * 2. Improves image quality when scaled in IE 7.
  */
 img {
   border: 0;
@@ -693,7 +758,6 @@ figure {
  * Address differences between Firefox and other browsers.
  */
 hr {
-  -moz-box-sizing: content-box;
   box-sizing: content-box;
   height: 0;
 }
@@ -707,6 +771,7 @@ pre {
 
 /**
  * Address odd `em`-unit font size rendering in all browsers.
+ * Correct font family set oddly in IE 6, Safari 4/5, and Chrome.
  */
 code,
 kbd,
@@ -724,9 +789,10 @@ samp {
  */
 /**
  * 1. Correct color not being inherited.
- *    Known issue: affects color of disabled elements.
+ *  Known issue: affects color of disabled elements.
  * 2. Correct font properties not being inherited.
  * 3. Address margins set differently in Firefox 4+, Safari, and Chrome.
+ * 4. Improves appearance and consistency in all browsers.
  */
 button,
 input,
@@ -758,10 +824,12 @@ select {
 
 /**
  * 1. Avoid the WebKit bug in Android 4.0.* where (2) destroys native `audio`
- *    and `video` controls.
+ *  and `video` controls.
  * 2. Correct inability to style clickable `input` types in iOS.
  * 3. Improve usability and consistency of cursor style between image-type
- *    `input` and others.
+ *  `input` and others.
+ * 4. Removes inner spacing in IE 7 without affecting normal text inputs.
+ *  Known issue: inner spacing remains in IE 6.
  */
 button,
 html input[type=button],
@@ -797,11 +865,9 @@ input {
 }
 
 /**
- * It's recommended that you don't attempt to style these elements.
- * Firefox's implementation doesn't respect box-sizing, padding, or width.
- *
  * 1. Address box sizing set to `content-box` in IE 8/9/10.
  * 2. Remove excess padding in IE 8/9/10.
+ *  Known issue: excess padding remains in IE 6.
  */
 input[type=checkbox],
 input[type=radio] {
@@ -821,14 +887,11 @@ input[type=number]::-webkit-outer-spin-button {
 
 /**
  * 1. Address `appearance` set to `searchfield` in Safari and Chrome.
- * 2. Address `box-sizing` set to `border-box` in Safari and Chrome
- *    (include `-moz` to future-proof).
+ * 2. Address `box-sizing` set to `border-box` in Safari and Chrome.
  */
 input[type=search] {
   -webkit-appearance: textfield; /* 1 */
-  -moz-box-sizing: content-box;
-  -webkit-box-sizing: content-box; /* 2 */
-  box-sizing: content-box;
+  box-sizing: content-box; /* 2 */
 }
 
 /**
@@ -853,6 +916,8 @@ fieldset {
 /**
  * 1. Correct `color` not being inherited in IE 8/9/10/11.
  * 2. Remove padding so people aren't caught out if they zero out fieldsets.
+ * 3. Corrects text not wrapping in Firefox 3.
+ * 4. Corrects alignment displayed oddly in IE 6/7.
  */
 legend {
   border: 0; /* 1 */
@@ -887,6 +952,15 @@ table {
 td,
 th {
   padding: 0;
+}
+
+ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 /*# sourceMappingURL=style.css.map */

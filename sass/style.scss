@@ -7,11 +7,15 @@
 @import "base/base";
 @import "base/buttons";
 @import "base/logo";
+@import "base/navigation";
+@import "base/icons";
+@import "base/tags";
 
 //Layout
 @import "layout/wrapper";
 @import "layout/header";
 @import "layout/footer";
+@import "layout/columns";
 
 //Component
 @import "component/contact-us";

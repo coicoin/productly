@@ -1,31 +1,44 @@
 .button {
-    font-family: 'Open Sans', Verdana, sans-serif;
+    @extend %font-primary;
+    @extend %transition;
+    @include font($size: 1.6rem, $height: 2.2rem, $weight: 600, $style: normal);
     padding: 11px 25px 13px;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 1.6rem;
-    line-height: 2.2rem;
     border-radius: 4px;
     cursor: pointer;
-    transition: all .3s;
     &_bordered {
         background: $color-light;
         border: 1px solid $color-border;
         color: $color-text-bordered-button;
+        &:hover {
+            background: $color-bordered-button-hover;
+            border-color: $color-bordered-button-hover;
+        }
     }
     &_colored {
         background: $color-colored-button;
         color: $color-light;
         border: 1px solid $color-colored-button;
+        &:hover {
+            background: $color-colored-button-hover;
+            border-color: $color-colored-button-hover;
+        }
     }
 }
 
-.button_bordered:hover {
-    background: $color-bordered-button-hover;
-    border: 1px solid $color-bordered-button-hover;
+.link-button {
+    @extend %font-additional;
+    @include font($size: 1.6rem, $height: 2.4rem, $weight: 600);
+    color: $color-colored-button;
+    display: inline-flex;
+    align-items: center;
 }
 
-.button_colored:hover {
-    background: $color-colored-button-hover;
-    border: 1px solid $color-colored-button-hover;
+.link-button__text {
+    margin-left: 9px;
+}
+
+.link-button:hover {
+    @extend %transition;
+    color: $color-colored-button-hover;
+    cursor: pointer;
 }

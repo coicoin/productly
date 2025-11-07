@@ -1,0 +1,27 @@
+.tags {
+    display: flex;
+    > * {
+        margin-right: 7px;
+    }
+}
+
+.tag {
+    @include font($size: 1.3rem, $height: 2.8rem, $weight: 400);
+    color: $color-text;
+    border-radius: 90px;
+    padding: 0 14px;
+    &_selected {
+        background: $color-colored-button;
+        color: $color-light;
+    }
+    &_bordered {
+        border: 1px solid $color-border;
+    }
+    &_colored {
+        background: $color-tag;
+    }
+}
+
+.tag:last-child {
+    margin-right: 0;
+}

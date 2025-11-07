@@ -17,28 +17,14 @@
     color: $color-heading;
 }
 
-.promo__text {
-    color: $color-text;
-}
-
-.promo__buttons {
-    margin-top: 45px;
-}
-
-.promo__buttons > .button {
+.promo__buttons > * {
     margin-right: 44px;
 }
 
-.promo__buttons > .link-button {
-    @extend %font-add;
-    @include font($size: 1.6rem, $height: 2.4rem, $weight: 600);
-    text-decoration: underline;
-    text-decoration-skip-ink: none;
-    color: $color-colored-button;
-}
-
-.promo__buttons > .link-button:hover {
-    color: $color-colored-button-hover;
-    cursor: pointer;
-    transition: all .3s;
+.promo__text {
+    max-width: 487px;
+    color: $color-text;
+    @extend %font-additional;
+    @include font($size: 1.8rem, $height: 2.8rem, $weight: 400);
+    margin-bottom: 45px;
 }

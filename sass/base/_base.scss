@@ -1,14 +1,15 @@
+
 html {
     font-size: 10px;
 }
 
 body {
-    font-size: 1.6rem;
-    font-family: 'Open Sans', Verdana, sans-serif;
+    @extend %font-primary;
+    @include font($size: 1.6rem, $height: 2.6rem, $weight: normal);
 }
 
 h1 {
-    @extend %font-add;
+    @extend %font-additional;
     @include font($size: 4.4rem, $height: 5.4rem);
 }
 
@@ -27,4 +28,9 @@ h4 {
 
 h5 {
     @include font($size: 1.6rem, $height: 2.6rem);
+}
+
+.block_shadowed {
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
 }
